@@ -136,4 +136,4 @@ uv build
 
 Fixture tests do not spend provider credits. There is no configured type checker; Ruff and pytest are the repository checks. For local server and HTTP smoke commands, see [development](docs/development.md). Third-party reuse is credited in [NOTICE](NOTICE) and the retained [web-layer license](src/research_engine/providers/web/LICENSE.research-mcp). This repository does not yet declare a project-wide license.
 
-Research MCP is developed and maintained by [HTL 16666 Media](https://mr16666.com).
+Research MCP is developed and maintained by [Nimbfuse](https://nimbfuse.com).
