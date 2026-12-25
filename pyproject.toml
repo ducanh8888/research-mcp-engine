@@ -20,8 +20,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://mr16666.com/products"
-Organization = "https://mr16666.com"
+Homepage = "https://nimbfuse.com"
+Organization = "https://nimbfuse.com"
 
 [project.optional-dependencies]
 dev = ["pytest>=9,<10", "pytest-asyncio>=1,<2", "respx>=0.22,<1", "ruff>=0.13,<1"]
